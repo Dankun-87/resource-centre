@@ -167,4 +167,3 @@ def display_counts():
     print("Cameras available:", count_available(cameras)) 
     print("Laptops available:", count_available(laptops))
 
-print()
