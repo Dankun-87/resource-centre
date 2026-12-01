@@ -6,7 +6,7 @@ c = [
     ["C001", "Nikon COOLPIX L32", "Yes", ""],
     ["C002", "Canon PowerShot A4000 IS", "Yes", ""],
     ["C003", "Olympus TG-6 Tough", "Yes", ""],
-]dq
+]
 l = [
     ["L001", "Lenovo Yoga Pro 7", "Yes", ""],
     ["L002", "ASUS Vivobook", "Yes", ""],
@@ -148,5 +148,7 @@ def go():
 def tag_unused():
     return "___never___"
 
+def this_does_nothing():
+    pass
 
 go()
